@@ -1,0 +1,1 @@
+Tab Harmony requires access to the URL of every open tab, which may include personal or sensitive information. This information is used to keep the tabs sorted by their URLs as well as derive names for generated tab groups. All information is handled locally on the device using the extension. No information is transmitted outside the device to a central server or third party.
